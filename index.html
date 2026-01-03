@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pattern Analysis: Elle | Noisebridge Documentation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="site-title glitch" data-text="PATTERN ANALYSIS">PATTERN ANALYSIS</h1>
+      <p class="site-subtitle">// Behavioral Documentation Project — Noisebridge Community</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Overview</a></li>
+        <li><a href="timeline.html">Timeline</a></li>
+        <li><a href="patterns/policy-injection.html">Policy Injection</a></li>
+        <li><a href="patterns/triangulation.html">Triangulation</a></li>
+        <li><a href="patterns/escalation.html">Escalation Moves</a></li>
+        <li><a href="patterns/all.html">All Patterns</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section>
+        <h2>Executive Summary</h2>
+        <p>This documentation presents a pattern analysis of behavioral incidents involving a community member at Noisebridge, spanning from July 2024 to December 2025. The analysis uses Friedrich Glasl's 9-stage conflict escalation model to identify recurring tactics that unnecessarily elevate conflicts.</p>
+        
+        <div class="alert alert-info">
+          <strong>Methodology:</strong> This analysis distinguishes between primary sources (direct messages, first-hand accounts) and interpretive context (observations from community discussions). All claims are sourced to specific Discord messages or documented incidents.
+        </div>
+      </section>
+
+      <section>
+        <h2>Key Finding: Stage-Skipping</h2>
+        <p>The core pattern identified is <strong>stage-skipping</strong> — bypassing early conflict stages where dialogue and resolution are possible, jumping directly to coalition-building and character attacks.</p>
+        
+        <div class="terminal">
+          <div class="terminal-line"><span class="terminal-prompt">NORMAL_CONFLICT $</span> <span class="terminal-output">Stage 1 → 2 → [resolution possible] → 3 → [resolution possible] → 4...</span></div>
+          <div class="terminal-line"><span class="terminal-prompt">OBSERVED_PATTERN $</span> <span class="terminal-output">Stage 1 → 2 → <span style="color: var(--red)">[SKIP]</span> → 4-5-6</span></div>
+          <div class="terminal-line"><span class="terminal-prompt">MECHANISM $</span> <span class="terminal-output">identity_reframe | policy_injection | triangulation</span></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Documented Patterns</h2>
+        <div class="pattern-grid">
+          
+          <a href="patterns/policy-injection.html" class="pattern-card">
+            <h3>Policy Injection</h3>
+            <p>Fabricating rules as established community policy to gain procedural advantage in disputes.</p>
+            <div class="stage-jump">
+              <span class="from">Stage 2</span>
+              <span class="arrow">→</span>
+              <span class="to">Stage 3-4</span>
+            </div>
+          </a>
+
+          <a href="patterns/triangulation.html" class="pattern-card">
+            <h3>Triangulation</h3>
+            <p>Recruiting third parties to apply pressure, often with reframed narratives of conflicts.</p>
+            <div class="stage-jump">
+              <span class="from">Stage 2-3</span>
+              <span class="arrow">→</span>
+              <span class="to">Stage 4</span>
+            </div>
+          </a>
+
+          <a href="patterns/identity-reframing.html" class="pattern-card">
+            <h3>Identity Reframing</h3>
+            <p>Transforming substantive disagreements into identity-based accusations (sexism, racism).</p>
+            <div class="stage-jump">
+              <span class="from">Stage 2</span>
+              <span class="arrow">→</span>
+              <span class="to">Stage 4-5</span>
+            </div>
+          </a>
+
+          <a href="patterns/mechanism-weaponization.html" class="pattern-card">
+            <h3>Mechanism Weaponization</h3>
+            <p>Using safety tools (ATL, disengagement) as weapons for punishment rather than protection.</p>
+            <div class="stage-jump">
+              <span class="from">Stage 3</span>
+              <span class="arrow">→</span>
+              <span class="to">Stage 6</span>
+            </div>
+          </a>
+
+          <a href="patterns/narrative-control.html" class="pattern-card">
+            <h3>Narrative Misrepresentation</h3>
+            <p>Misrepresenting discussions, decisions, or events in ways that claim false consensus.</p>
+            <span class="tag tag-pattern">Maintains Stage 4-5</span>
+          </a>
+
+          <a href="patterns/channel-manipulation.html" class="pattern-card">
+            <h3>Channel Manipulation</h3>
+            <p>Contradictory positions on public vs. private communication depending on advantage.</p>
+            <div class="stage-jump">
+              <span class="from">Stage 2</span>
+              <span class="arrow">→</span>
+              <span class="to">Stage 5</span>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <section>
+        <h2>Impact Summary</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Impact</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Contributors Lost</td>
+              <td>Wyatt (considered leaving), Justin Morrison (disengaged), Selim (disappeared), others</td>
+            </tr>
+            <tr>
+              <td>Resources Consumed</td>
+              <td>Mediator time, community discussions, rule change proposals</td>
+            </tr>
+            <tr>
+              <td>Governance Damage</td>
+              <td>Fabricated rules cited as precedent, safety mechanisms undermined</td>
+            </tr>
+            <tr>
+              <td>Trust Erosion</td>
+              <td>Good-faith participation assumptions exploited</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>The Eight Escalation Moves</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Move</th>
+              <th>Stage Jump</th>
+              <th>Function</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Identity Reframing</td>
+              <td><span class="tag tag-stage">2 → 4-5</span></td>
+              <td>Transform disagreement into character attack</td>
+            </tr>
+            <tr>
+              <td>Policy Injection</td>
+              <td><span class="tag tag-stage">2 → 3-4</span></td>
+              <td>Fabricate procedural advantage</td>
+            </tr>
+            <tr>
+              <td>Ally Recruitment</td>
+              <td><span class="tag tag-stage">2-3 → 4</span></td>
+              <td>Build coalition, increase pressure</td>
+            </tr>
+            <tr>
+              <td>Mechanism Weaponization</td>
+              <td><span class="tag tag-stage">3 → 6</span></td>
+              <td>Use safety tools as threats</td>
+            </tr>
+            <tr>
+              <td>Forced Public Escalation</td>
+              <td><span class="tag tag-stage">2 → 5</span></td>
+              <td>Eliminate face-saving options</td>
+            </tr>
+            <tr>
+              <td>Dismissive Reframing</td>
+              <td><span class="tag tag-pattern">Maintains 4-5</span></td>
+              <td>Block de-escalation attempts</td>
+            </tr>
+            <tr>
+              <td>Victim Repositioning</td>
+              <td><span class="tag tag-pattern">Maintains 4-5</span></td>
+              <td>Build sympathy, deflect accountability</td>
+            </tr>
+            <tr>
+              <td>Unilateral Authority</td>
+              <td><span class="tag tag-stage">2 → 6</span></td>
+              <td>Bypass dialogue with pronouncements</td>
+            </tr>
+          </tbody>
+        </table>
+        <p><a href="patterns/escalation.html">View full Glasl analysis →</a></p>
+      </section>
+
+      <section>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="timeline.html">📅 Complete Incident Timeline</a></li>
+          <li><a href="patterns/policy-injection.html">📋 Policy Injection Analysis</a></li>
+          <li><a href="patterns/escalation.html">📈 Glasl Escalation Moves</a></li>
+          <li><a href="https://www.noisebridge.net/wiki/Policy_Injection" target="_blank">🔗 Noisebridge Wiki: Policy Injection</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Documentation compiled January 2025 | Noisebridge Community Analysis</p>
+      <p>Framework: Friedrich Glasl's 9-Stage Conflict Escalation Model</p>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
